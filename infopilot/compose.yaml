@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    env_file:
+      - .env
+    # 一次性任务：不写 restart、不写 ports、不打后台
